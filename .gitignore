@@ -1,0 +1,10 @@
+# Maven derleme çıktıları
+target/
+
+# Editör dosyaları
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
